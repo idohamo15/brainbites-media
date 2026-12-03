@@ -45,7 +45,12 @@ Old backlog EMPTY: YouTube is caught up with Instagram as of Dec 6 03:00 (LossAv
 Titles/descriptions in yt_meta.json (use the same text as the Instagram caption). Files: videos/BrainBites_<Name>.mp4 (copies also in G:\My Drive\Brainbites).
 Planned Instagram: Dec 5 07:00 #1; Dec 6 07:00 #2, 19:00 #3; Dec 7 #4/#5; Dec 8 #6/#7; Dec 9 #8/#9; Dec 10 #10/#11; Dec 11 #12/#13; Dec 12 07:00 #14.
 Planned YouTube: Dec 6 07:00 #1; Dec 7 03:00 #2, 07:00 #3; Dec 8 #4/#5; Dec 9 #6/#7; Dec 10 #8/#9; Dec 11 #10/#11; Dec 12 #12/#13; Dec 13 03:00 #14.
-None of Batch 5 is scheduled yet (as of Dec 3).
+Batch 5 SCHEDULED so far (Dec 3, verified in both schedulers):
+- Instagram: Dec 5 07:00 InattentionalBlindness | Dec 6 07:00 Because, 19:00 TestingEffect | Dec 7 07:00 LikingGap, 19:00 Misinformation
+- YouTube: Dec 6 07:00 InattentionalBlindness | Dec 7 03:00 Because, 07:00 TestingEffect | Dec 8 03:00 LikingGap, 07:00 Misinformation
+NEXT RUN: Instagram from Dec 8 07:00 = #6 ImplementationIntentions; YouTube from Dec 9 03:00 = #6 ImplementationIntentions. Instagram is empty from Dec 8 until the next run (Wed Dec 9 08:30), so Dec 8 07:00/19:00 and Dec 9 07:00 will be missed unless the PC is on earlier.
+Instagram caption format: title line, newline, YouTube description with #shorts removed (Dec 5 InattentionalBlindness went out without the title line and with #shorts).
+Business Suite tip: use find refs (mm/dd/yyyy textbox, "<Weekday>, D Month YYYY" calendar button, hours/minutes spinbuttons with ArrowUp/Down); coordinate clicks hit the wrong things (once toggled "Add a poll"). Always confirm the Schedule tab is selected (else the blue button says Share).
 Stats on Dec 2 (YouTube views): SocialProof 1.2k, DoorwayEffect 420, Decoy 124, Frequency 120, PeakEnd 116; most others 10-100. Relatable everyday hooks + crowd/real-experiment visuals win. Instagram is not connected in Metricool (only TikTok), so no IG analytics there.
 
 ## Catch-up status (Dec 3)
