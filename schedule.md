@@ -34,7 +34,7 @@ Next free: Dec 5 07:00 -> Batch 5 (see below). Instagram also posted the older v
 Mint already public. No Anchoring draft exists (Anchoring is public since Nov 26).
 Dec 2 run (not logged at the time): Zeigarnik .. Overjustification uploaded and scheduled as above.
 Dec 3 run: uploaded PygmalionEffect (Dec 5 19:00) and LossAversion (Dec 6 03:00). Verified in Studio (scheduled timestamps checked).
-Stray duplicate draft still in Studio: "Your brain listens to conversations you can't hear" (CocktailParty, video id PCUnS4INwMY, uploaded Dec 2, Draft). The real CocktailParty is scheduled Dec 4 19:00 (id JKf5kddKSPM). Deleting the draft was blocked by the permission check on Dec 3: delete it manually or next run.
+Stray duplicate CocktailParty draft (PCUnS4INwMY) deleted Dec 3 with the user's OK; no drafts left. Real CocktailParty stays scheduled Dec 4 19:00 (JKf5kddKSPM).
 Studio upload tips (Dec 2 run): the date input in the date picker accepts typed "D Mon YYYY" + Enter; time zone sometimes resets to "Local Time (GMT+0200)" after a date change: re-pick Jerusalem. Never send Escape (closes the dialog and cancels the upload). ~10 uploads/day limit (a cancelled upload still counts; user asked to tap Verify on Dec 2).
 
 ## YouTube backlog to upload (order)
