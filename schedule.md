@@ -35,6 +35,7 @@ Mint already public. No Anchoring draft exists (Anchoring is public since Nov 26
 Dec 2 run (not logged at the time): Zeigarnik .. Overjustification uploaded and scheduled as above.
 Dec 3 run: uploaded PygmalionEffect (Dec 5 19:00) and LossAversion (Dec 6 03:00). Verified in Studio (scheduled timestamps checked).
 Stray duplicate CocktailParty draft (PCUnS4INwMY) deleted Dec 3 with the user's OK; no drafts left. Real CocktailParty stays scheduled Dec 4 19:00 (JKf5kddKSPM).
+Studio upload tips (Dec 9): execCommand title/description no longer sticks when the pane is in the background; click the textbox ref, ctrl+a and TYPE (computer type). Hashtag suggestion popups can cover the date picker: hide them via style.display=none (never Escape). Time: click the time input, then JS-click the [role=option] with the exact 'HH:MM' text.
 Studio upload tips (Dec 2 run): the date input in the date picker accepts typed "D Mon YYYY" + Enter; time zone sometimes resets to "Local Time (GMT+0200)" after a date change: re-pick Jerusalem. Never send Escape (closes the dialog and cancels the upload). ~10 uploads/day limit (a cancelled upload still counts; user asked to tap Verify on Dec 2).
 
 ## YouTube backlog to upload (order)
@@ -48,10 +49,47 @@ Planned YouTube: Dec 6 07:00 #1; Dec 7 03:00 #2, 07:00 #3; Dec 8 #4/#5; Dec 9 #6
 Batch 5 SCHEDULED so far (Dec 3, verified in both schedulers):
 - Instagram: Dec 5 07:00 InattentionalBlindness | Dec 6 07:00 Because, 19:00 TestingEffect | Dec 7 07:00 LikingGap, 19:00 Misinformation | Dec 8 07:00 ImplementationIntentions, 19:00 ChangeBlindness | Dec 9 07:00 PricePlacebo
 - YouTube: Dec 6 07:00 InattentionalBlindness | Dec 7 03:00 Because, 07:00 TestingEffect | Dec 8 03:00 LikingGap, 07:00 Misinformation | Dec 9 03:00 ImplementationIntentions, 07:00 ChangeBlindness
-NEXT RUN (Wed Dec 9 08:30): Instagram from Dec 9 19:00 = #9 AttributionError, then #10 FreshStart Dec 10 07:00 ... #14 SocialLoafing Dec 12 07:00. YouTube from Dec 10 03:00 = #8 PricePlacebo, #9 AttributionError Dec 10 07:00 ... #14 SocialLoafing Dec 13 03:00.
+- Dec 9 run: YouTube #8-#14 SCHEDULED and verified in Studio: Dec 10 03:00 PricePlacebo, 07:00 AttributionError | Dec 11 03:00 FreshStart, 07:00 ChoiceBlindness | Dec 12 03:00 Framing, 07:00 HindsightBias | Dec 13 03:00 SocialLoafing. Batch 5 is now fully scheduled on both platforms (IG to Dec 12 07:00, YT to Dec 13 03:00).
+Dec 9 run (15:50-16:30 Israel, PC was on late): Instagram #9-#14 SCHEDULED via the Reels composer and verified in Planner: Dec 9 19:00 AttributionError | Dec 10 07:00 FreshStart, 19:00 ChoiceBlindness | Dec 11 07:00 Framing, 19:00 HindsightBias | Dec 12 07:00 SocialLoafing.
+OLD NOTE (Dec 3) - NEXT RUN (Wed Dec 9 08:30): Instagram from Dec 9 19:00 = #9 AttributionError, then #10 FreshStart Dec 10 07:00 ... #14 SocialLoafing Dec 12 07:00. YouTube from Dec 10 03:00 = #8 PricePlacebo, #9 AttributionError Dec 10 07:00 ... #14 SocialLoafing Dec 13 03:00.
 Instagram caption format: title line, newline, YouTube description with #shorts removed (Dec 5 InattentionalBlindness went out without the title line and with #shorts).
-Business Suite tip: use find refs (mm/dd/yyyy textbox, "<Weekday>, D Month YYYY" calendar button, hours/minutes spinbuttons with ArrowUp/Down); coordinate clicks hit the wrong things (once toggled "Add a poll"). Always confirm the Schedule tab is selected (else the blue button says Share).
+Business Suite tip (Dec 9): use the REELS composer (business.facebook.com/latest/reels_composer/?asset_id=1451188294741823&business_id=1840334900439428); the normal post composer rejects 9:16 video. Type the caption with real keystrokes (computer type + Enter Enter); scripted execCommand/paste breaks the Lexical editor. Attach video by patching HTMLInputElement.prototype.click to set the relay Blob, then click Add Video. Next, Next, Schedule tab, date box mm/dd/yyyy + Enter, hours/minutes/meridiem spinbuttons with ArrowUp/Down (minutes step 1).
+Older tip: use find refs (mm/dd/yyyy textbox, "<Weekday>, D Month YYYY" calendar button, hours/minutes spinbuttons with ArrowUp/Down); coordinate clicks hit the wrong things (once toggled "Add a poll"). Always confirm the Schedule tab is selected (else the blue button says Share).
 Stats on Dec 2 (YouTube views): SocialProof 1.2k, DoorwayEffect 420, Decoy 124, Frequency 120, PeakEnd 116; most others 10-100. Relatable everyday hooks + crowd/real-experiment visuals win. Instagram is not connected in Metricool (only TikTok), so no IG analytics there.
+
+## Batch 6 (Dec 9 run) - 14 NEW videos: scripts + visuals + audio code done, NOT YET VOICED/RENDERED
+Blocked: the PC went offline at 16:17 Israel time mid-voiceover (first AI Studio run), and git push to this repo was refused
+(the Wed production task's session was not given idohamo15/brainbites-media). Work is saved in Drive: brainbites_batch6_wip.tgz
+(id 1diJC2Z2CDzTPHinOSMbIgHf2dcAxtTs-, in the Brainbites folder) with NOTES.md (exact AI Studio settings + build steps).
+Titles/descriptions for all 14 are already in yt_meta.json (keys below). Order for BOTH platforms:
+1 Obedience, 2 Stroop, 3 Conformity, 4 ContagiousYawning, 5 IllusionOfTransparency, 6 CognitiveDissonance, 7 IdentifiableVictim,
+8 SerialPosition, 9 MozartEffect, 10 UltimatumGame, 11 IllusoryTruth, 12 SpacingEffect, 13 LaborIllusion, 14 Doodling
+Planned Instagram: Dec 12 19:00 #1; Dec 13 07:00 #2, 19:00 #3; ... two a day -> Dec 19 07:00 #14.
+Planned YouTube: Dec 13 07:00 #1; Dec 14 03:00 #2, 07:00 #3; ... -> Dec 20 03:00 #14.
+AI Studio note (Dec 9): speech page redesigned; default model is Gemini 3.8 Flash TTS - pick "Gemini 2.5 Flash Preview TTS" in the
+model picker, "Create new dialog", voice settings -> Sadaltager + Audio Profile; Scene box above the speech block.
+Stats Dec 9 (YouTube views): SocialProof 1.2k, CocktailParty 1.1k, Pygmalion 1.1k, Overjustification 1.06k, InattentionalBlindness 1.04k,
+ChangeBlindness 1.0k (first day), CurseOfKnowledge 1.0k, EndowmentEffect 660, LossAversion 520; decision-bias topics mostly <100.
+Famous classic experiments with a perception/social twist win -> Batch 6 topic choice.
+
+## Dec 23 run (Wed production) - Batch 6 VOICED + RENDERED
+- All 14 voiceovers generated 08:40-09:10 (AI Studio, Gemini 2.5 Flash Preview TTS, Sadaltager + Audio Profile + Scene from v6/NOTES.md), saved as
+  G:\My Drive\Brainbites\BrainBites_VO6_<folder>.wav. Built-in browser downloads land directly in that folder with the name given by a JS <a download>.
+  (Two downloads silently went missing while a second tab was navigating; regenerated. Keep only the AI Studio tab open while downloading.)
+- QA fixes before final build: Obedience (camera widened, labels no longer clipped at the right edge, "450 volts" off the face), UltimatumGame (title pill and
+  end title were clipped by the zoom), ContagiousYawning (label clipped at the edge), IllusoryTruth (pills overlapped the meter label).
+- Finished mp4s (1080x1920, 60 fps) copied to G:\My Drive\Brainbites\BrainBites_<Name>.mp4. NOT in this repo: git push from the scheduled production run
+  is refused (repo not authorized for the scheduled tasks), and the Drive connector only takes files under ~7.5 MB.
+  => The next run with repo access must first copy the Batch 6 mp4s from the Drive folder into videos/ (relay.html and the Studio fetch read from here).
+- yt_meta.json now holds Batch 6 titles/descriptions (merged from the Dec 9 Drive copy).
+- NOTHING has been scheduled since Instagram Dec 12 07:00 (SocialLoafing) and YouTube Dec 13 03:00 (SocialLoafing): the Dec 17 scheduling run also lacked repo access.
+- Batch 6 posting order (both platforms): 1 Obedience, 2 Stroop, 3 Conformity, 4 ContagiousYawning, 5 IllusionOfTransparency, 6 CognitiveDissonance,
+  7 IdentifiableVictim, 8 SerialPosition, 9 MozartEffect, 10 UltimatumGame, 11 IllusoryTruth, 12 SpacingEffect, 13 LaborIllusion, 14 Doodling.
+  Suggested restart: Instagram from the first free slot (e.g. Dec 24 19:00, then 07:00 + 19:00 daily); YouTube from the next 03:00 slot (03:00 + 07:00 daily).
+- Stats Dec 23: YouTube last 28 days 11.9k views; Shorts since Dec 9: ChangeBlindness 1,022, Because 336, TestingEffect 145, Misinformation 103, rest 3-64.
+  Instagram (Business Suite, last 30 days): Framing 1,549 views (5 shares, 6 saves), PricePlacebo 1,202, SocialLoafing 314, AttributionError 274, others 130-190.
+  => Counter-intuitive "same thing, opposite result" studies with money/choices do best on Instagram; perception tricks do best on YouTube.
+- Batch 7 is due by ~Dec 30 (Batch 6 covers about 7 days once scheduling resumes).
 
 ## Catch-up status (Dec 3)
 CAUGHT UP. Both platforms end with LossAversion (Instagram Dec 4 07:00, YouTube Dec 6 03:00).
@@ -60,3 +98,4 @@ All 21 older mp4s are on both platforms. Batch 5 (14 videos) covers Instagram to
 
 ## Fact-check caveats (already in captions)
 LossAversion (raising scene = illustration; "twice" = average), SunkCost (only first half of season), ParadoxOfChoice (replications mixed), Pygmalion (debated, small effects), DunningKruger (statistical-artifact critique), DefaultEffect (registered consent, not donations), ChangeBlindness (small study), Because (small study, mixed replications), ImplementationIntentions (one-week student study), PricePlacebo (small single study), FreshStart (correlational), LikingGap (Maya = dramatization), HindsightBias (on-screen % = labelled examples).
+Batch 6: Conformity (1950s US male students), CognitiveDissonance (small study, mild ratings), IdentifiableVictim (later studies smaller; child = illustration), IllusionOfTransparency (Dan = dramatization), SerialPosition (Sam = dramatization), UltimatumGame ($100 = illustration), Obedience (later doubts about belief in shocks), MozartEffect (myth-busting), SpacingEffect (Zoe/Leo = dramatization), Doodling (original not replicated).
