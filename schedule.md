@@ -1,22 +1,23 @@
 # BrainBites schedule log (THE live log: read + update every run; the Drive copy is outdated)
 
 ## CURRENT STATUS (Dec 24 scheduling run, started 14:35 Israel) - READ THIS FIRST
-Batch 6 is SCHEDULED: all 14 on Instagram, first 10 on YouTube (daily upload limit hit after 10).
+Batch 6 is SCHEDULED: all 14 on Instagram, 9 on YouTube (10 uploads used the daily limit; one of them failed).
 | Date | YT 03:00 | YT 07:00 | IG 07:00 | IG 19:00 |
 |---|---|---|---|---|
 | Dec 24 | - | - | - | Obedience |
 | Dec 25 | Obedience | Stroop | Stroop | Conformity |
 | Dec 26 | Conformity | ContagiousYawning | ContagiousYawning | IllusionOfTransparency |
-| Dec 27 | IllusionOfTransparency | CognitiveDissonance | CognitiveDissonance | IdentifiableVictim |
+| Dec 27 | IllusionOfTransparency | **EMPTY: CognitiveDissonance upload FAILED** | CognitiveDissonance | IdentifiableVictim |
 | Dec 28 | IdentifiableVictim | SerialPosition | SerialPosition | MozartEffect |
 | Dec 29 | MozartEffect | UltimatumGame | UltimatumGame | IllusoryTruth |
 | Dec 30 | **IllusoryTruth (TO UPLOAD)** | **SpacingEffect (TO UPLOAD)** | SpacingEffect | LaborIllusion |
 | Dec 31 | **LaborIllusion (TO UPLOAD)** | **Doodling (TO UPLOAD)** | Doodling | free |
-- NEXT YouTube upload: IllusoryTruth, SpacingEffect, LaborIllusion, Doodling, from the next free slot (Dec 30 03:00 if done before then). Then Batch 7.
+- NEXT YouTube upload: CognitiveDissonance (Dec 27 07:00 if still possible, else the next free slot), IllusoryTruth, SpacingEffect, LaborIllusion, Doodling, from the next free slot (Dec 30 03:00 if done before then). Then Batch 7.
 - NEXT Instagram slot: Dec 31 19:00 -> Batch 7 #1 (not made yet; needed by Dec 31).
 - Gap: nothing was posted on Instagram Dec 12 19:00 - Dec 24 07:00 or on YouTube Dec 13 07:00 - Dec 24.
-- No "BrainBites Anchoring" draft and no other drafts on YouTube.
-- Catch-up: YouTube is 4 videos behind; caught up once the 4 above are uploaded (slots to Dec 31 07:00). Posting stays at two a day on both.
+- No "BrainBites Anchoring" draft and no other drafts on YouTube. One dead entry "Paid less, liked it more" (Processing abandoned, NJibDzEsZPk) remains in the
+  Shorts list; it cannot publish. Delete it with the user's OK. Cause: page reloaded while its upload was still running. Never reload Studio until "Upload complete".
+- Catch-up: YouTube is 5 videos behind; caught up once the 5 above are uploaded (Dec 31 if done in time, otherwise about Jan 2). Posting stays at two a day on both.
 - STUCK COPY TO DELETE (needs the user's OK): the first Conformity upload never finished processing. It is listed as "brainbites067's Video" (reel ID 1052181660527287)
   in Business Suite > Content > Scheduled and was moved to Jan 15, 2027 19:00 so it cannot post twice now. A fresh, verified copy holds Dec 25 19:00.
   Delete the stuck one before Jan 15. Lesson: wait for the upload bar to show 100% before Next; afterwards check every row has a thumbnail.
