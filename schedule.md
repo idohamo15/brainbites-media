@@ -17,7 +17,9 @@ Batch 6 is SCHEDULED: all 14 on Instagram, first 10 on YouTube (daily upload lim
 - Gap: nothing was posted on Instagram Dec 12 19:00 - Dec 24 07:00 or on YouTube Dec 13 07:00 - Dec 24.
 - No "BrainBites Anchoring" draft and no other drafts on YouTube.
 - Catch-up: YouTube is 4 videos behind; caught up once the 4 above are uploaded (slots to Dec 31 07:00). Posting stays at two a day on both.
-- Instagram check: Dec 25 19:00 (Conformity) was slow to process (listed as "brainbites067's Video", no thumbnail); see the note below if it needed a fix.
+- STUCK COPY TO DELETE (needs the user's OK): the first Conformity upload never finished processing. It is listed as "brainbites067's Video" (reel ID 1052181660527287)
+  in Business Suite > Content > Scheduled and was moved to Jan 15, 2027 19:00 so it cannot post twice now. A fresh, verified copy holds Dec 25 19:00.
+  Delete the stuck one before Jan 15. Lesson: wait for the upload bar to show 100% before Next; afterwards check every row has a thumbnail.
 
 ### Fast method that worked Dec 24 (about 35 s per video)
 - YouTube: prefetch the mp4 blobs into window vars first (a fetch hanging inside a 50 s browser batch looks like a failure but can still upload: check the Shorts
