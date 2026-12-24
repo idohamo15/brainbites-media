@@ -1,5 +1,33 @@
 # BrainBites schedule log (THE live log: read + update every run; the Drive copy is outdated)
 
+## CURRENT STATUS (Dec 24 scheduling run, started 14:35 Israel) - READ THIS FIRST
+Batch 6 is SCHEDULED: all 14 on Instagram, first 10 on YouTube (daily upload limit hit after 10).
+| Date | YT 03:00 | YT 07:00 | IG 07:00 | IG 19:00 |
+|---|---|---|---|---|
+| Dec 24 | - | - | - | Obedience |
+| Dec 25 | Obedience | Stroop | Stroop | Conformity |
+| Dec 26 | Conformity | ContagiousYawning | ContagiousYawning | IllusionOfTransparency |
+| Dec 27 | IllusionOfTransparency | CognitiveDissonance | CognitiveDissonance | IdentifiableVictim |
+| Dec 28 | IdentifiableVictim | SerialPosition | SerialPosition | MozartEffect |
+| Dec 29 | MozartEffect | UltimatumGame | UltimatumGame | IllusoryTruth |
+| Dec 30 | **IllusoryTruth (TO UPLOAD)** | **SpacingEffect (TO UPLOAD)** | SpacingEffect | LaborIllusion |
+| Dec 31 | **LaborIllusion (TO UPLOAD)** | **Doodling (TO UPLOAD)** | Doodling | free |
+- NEXT YouTube upload: IllusoryTruth, SpacingEffect, LaborIllusion, Doodling, from the next free slot (Dec 30 03:00 if done before then). Then Batch 7.
+- NEXT Instagram slot: Dec 31 19:00 -> Batch 7 #1 (not made yet; needed by Dec 31).
+- Gap: nothing was posted on Instagram Dec 12 19:00 - Dec 24 07:00 or on YouTube Dec 13 07:00 - Dec 24.
+- No "BrainBites Anchoring" draft and no other drafts on YouTube.
+- Catch-up: YouTube is 4 videos behind; caught up once the 4 above are uploaded (slots to Dec 31 07:00). Posting stays at two a day on both.
+- Instagram check: Dec 25 19:00 (Conformity) was slow to process (listed as "brainbites067's Video", no thumbnail); see the note below if it needed a fix.
+
+### Fast method that worked Dec 24 (about 35 s per video)
+- YouTube: prefetch the mp4 blobs into window vars first (a fetch hanging inside a 50 s browser batch looks like a failure but can still upload: check the Shorts
+  list for a draft before retrying). execCommand title/description worked with the Studio tab in front. After the first upload, click Create > Upload videos and
+  reuse the page. Date: real click on the date box, ctrl+a, type "27 Dec 2026", Enter; then time, then time zone.
+  One video per browser batch. Upload cap = 10 per day unless the user does the one-time "Verify".
+- Instagram: load the Reels composer, attach via relay, focus the caption box by JS, type with computer type (\n works), Escape, click Next until the "Schedule"
+  button exists, date box: real click, ctrl+a, mm/dd/yyyy, Enter. Time: dispatch keydown ArrowUp/ArrowDown on the [role=spinbutton] inputs until
+  aria-valuenow matches (scripted keys work). Check date/time by script, then click the last "Schedule" button. Verify in Content > Scheduled.
+
 ## Rules (Asia/Jerusalem)
 - Until YouTube catches up with Instagram (est. ~Dec 6, 2026): YouTube 3/day at 03:00, 07:00, 19:00; Instagram 1/day at 07:00.
 - After catch-up: both twice a day. YouTube 03:00 + 07:00; Instagram 07:00 + 19:00. Same videos, same order.
