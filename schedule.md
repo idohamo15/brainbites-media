@@ -13,7 +13,7 @@ Batch 6 is SCHEDULED: all 14 on Instagram, 9 on YouTube (10 uploads used the dai
 | Dec 30 | **IllusoryTruth (TO UPLOAD)** | **SpacingEffect (TO UPLOAD)** | SpacingEffect | LaborIllusion |
 | Dec 31 | **LaborIllusion (TO UPLOAD)** | **Doodling (TO UPLOAD)** | Doodling | free |
 - NEXT YouTube upload: CognitiveDissonance (Dec 27 07:00 if still possible, else the next free slot), IllusoryTruth, SpacingEffect, LaborIllusion, Doodling, from the next free slot (Dec 30 03:00 if done before then). Then Batch 7.
-- RETRY SET: a one-off task on Fri Dec 25 15:43 Israel uploads these 5 if the PC is on (check the live Shorts list first, to avoid duplicates). Re-upload tried Dec 24 15:08: daily limit.
+- RETRY MISSED: Fri Dec 25 15:43 Israel the PC was offline, so the 5 are STILL NOT UPLOADED. The next run with the PC on must do them first (check the live Shorts list to avoid duplicates; if a planned slot has passed, use the next free one).
 - NEXT Instagram slot: Dec 31 19:00 -> Batch 7 #1 (not made yet; needed by Dec 31).
 - Gap: nothing was posted on Instagram Dec 12 19:00 - Dec 24 07:00 or on YouTube Dec 13 07:00 - Dec 24.
 - No "BrainBites Anchoring" draft and no other drafts on YouTube. One dead entry "Paid less, liked it more" (Processing abandoned, NJibDzEsZPk) remains in the
