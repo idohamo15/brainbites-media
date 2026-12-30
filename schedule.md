@@ -17,7 +17,7 @@ Bold = YouTube TO UPLOAD (planned slot). Everything not bold is scheduled. ALL o
 - NEXT UPLOADS (YouTube only, 8 videos): CharmPricing onward, in the order above. Files are in videos/, texts in yt_meta.json. 10 uploads were used on Dec 30 (the usual daily cap), so do these on Thu Dec 31.
 - Next free: Instagram Jan 7 19:00, YouTube Jan 8 03:00 -> Batch 8 (production run Wed Jan 6).
 - The PC was offline 09:49-10:13 on Dec 30, then came back; the Instagram work continued until 10:35.
-- STUCK COPY TO DELETE (needs the user's OK): "brainbites067's Video" (Conformity, reel ID 1052181660527287), scheduled Jan 15, 2027 19:00. Delete before Jan 15.
+- STUCK COPY (user OK given Dec 30; the Dec 30 production session deletes it Thu Dec 31 ~16:35, other runs leave it alone): "brainbites067's Video" (Conformity, reel ID 1052181660527287), scheduled Jan 15, 2027 19:00. Delete before Jan 15.
 - No dead entry "Paid less, liked it more" (NJibDzEsZPk) was seen in the first 30 rows of the Shorts list on Dec 30; the published copy is fine.
 - VOICE MODEL ENDS: "Gemini 2.5 Flash Preview TTS" is shut down on January 30, 2027. Test Sadaltager on Gemini 3.8 Flash TTS (or 3.8 Flash-Lite TTS) before then.
 
