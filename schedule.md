@@ -1,29 +1,39 @@
 # BrainBites schedule log (THE live log: read + update every run; the Drive copy is outdated)
 
-## CURRENT STATUS (Dec 24 scheduling run, started 14:35 Israel) - READ THIS FIRST
-Batch 6 is SCHEDULED: all 14 on Instagram, 9 on YouTube (10 uploads used the daily limit; one of them failed).
-| Date | YT 03:00 | YT 07:00 | IG 07:00 | IG 19:00 |
-|---|---|---|---|---|
-| Dec 24 | - | - | - | Obedience |
-| Dec 25 | Obedience | Stroop | Stroop | Conformity |
-| Dec 26 | Conformity | ContagiousYawning | ContagiousYawning | IllusionOfTransparency |
-| Dec 27 | IllusionOfTransparency | **EMPTY: CognitiveDissonance upload FAILED** | CognitiveDissonance | IdentifiableVictim |
-| Dec 28 | IdentifiableVictim | SerialPosition | SerialPosition | MozartEffect |
-| Dec 29 | MozartEffect | UltimatumGame | UltimatumGame | IllusoryTruth |
-| Dec 30 | **IllusoryTruth (TO UPLOAD)** | **SpacingEffect (TO UPLOAD)** | SpacingEffect | LaborIllusion |
-| Dec 31 | **LaborIllusion (TO UPLOAD)** | **Doodling (TO UPLOAD)** | Doodling | free |
-- NEXT YouTube upload: CognitiveDissonance (Dec 27 07:00 if still possible, else the next free slot), IllusoryTruth, SpacingEffect, LaborIllusion, Doodling, from the next free slot (Dec 30 03:00 if done before then). Then Batch 7.
-- RETRY MISSED: Fri Dec 25 15:43 Israel the PC was offline, so the 5 are STILL NOT UPLOADED. The next run with the PC on must do them first (check the live Shorts list to avoid duplicates; if a planned slot has passed, use the next free one).
-- NEXT Instagram slot: Dec 31 19:00 -> Batch 7 #1 (not made yet; needed by Dec 31).
-- Gap: nothing was posted on Instagram Dec 12 19:00 - Dec 24 07:00 or on YouTube Dec 13 07:00 - Dec 24.
-- No "BrainBites Anchoring" draft and no other drafts on YouTube. One dead entry "Paid less, liked it more" (Processing abandoned, NJibDzEsZPk) remains in the
-  Shorts list; it cannot publish. Delete it with the user's OK. Cause: page reloaded while its upload was still running. Never reload Studio until "Upload complete".
-- Catch-up: YouTube is 5 videos behind; caught up once the 5 above are uploaded (Dec 31 if done in time, otherwise about Jan 2). Posting stays at two a day on both.
-- STUCK COPY TO DELETE (needs the user's OK): the first Conformity upload never finished processing. It is listed as "brainbites067's Video" (reel ID 1052181660527287)
-  in Business Suite > Content > Scheduled and was moved to Jan 15, 2027 19:00 so it cannot post twice now. A fresh, verified copy holds Dec 25 19:00.
-  Delete the stuck one before Jan 15. Lesson: wait for the upload bar to show 100% before Next; afterwards check every row has a thumbnail.
+## CURRENT STATUS (Dec 30 production run, 09:04-10:30 Israel) - READ THIS FIRST
+YouTube is CAUGHT UP: the 4 missing Batch 6 videos are scheduled. (CognitiveDissonance was live on Dec 27 after all.) Batch 7 = 14 NEW videos, voiced and rendered.
+| Date | YT 03:00 | YT 07:00 | YT 19:00 | IG 07:00 | IG 19:00 |
+|---|---|---|---|---|---|
+| Dec 30 | - | - | IllusoryTruth | SpacingEffect | LaborIllusion |
+| Dec 31 | SpacingEffect | LaborIllusion | Doodling | Doodling | PowerOfFree |
+| Jan 1 | PowerOfFree | BlindSpot | - | BlindSpot | MontyHall |
+| Jan 2 | MontyHall | DenominationEffect | - | DenominationEffect | **MosesIllusion (TO UPLOAD)** |
+| Jan 3 | **MosesIllusion** | **PhantomVibration** | - | **PhantomVibration** | **CharmPricing** |
+| Jan 4 | **CharmPricing** | **BoubaKiki** | - | **BoubaKiki** | **WhiteBear** |
+| Jan 5 | **WhiteBear** | **BatAndBall** | - | **BatAndBall** | **FalseMemory** |
+| Jan 6 | **FalseMemory** | **RubberHand** | - | **RubberHand** | **CandleProblem** |
+| Jan 7 | **CandleProblem** | **ConfirmationBias** | - | **ConfirmationBias** | free -> Batch 8 #1 |
+Bold = TO UPLOAD (planned slot). Everything not bold is scheduled.
+- NEXT UPLOADS (both platforms): MosesIllusion onward, in the order above. Files are in videos/, texts in yt_meta.json. YouTube had 8 uploads on Dec 30 (cap about 10 per day).
+- The PC went offline at 09:49 on Dec 30, right before MosesIllusion.
+- CHECK FIRST: Instagram MontyHall (Jan 1 19:00) and DenominationEffect (Jan 2 07:00) were confirmed on submit but their thumbnails were not seen in Content > Scheduled yet.
+- Next free: Instagram Jan 7 19:00, YouTube Jan 8 03:00 -> Batch 8 (production run Wed Jan 6).
+- STUCK COPY TO DELETE (needs the user's OK): "brainbites067's Video" (Conformity, reel ID 1052181660527287), scheduled Jan 15, 2027 19:00. Delete before Jan 15.
+- No dead entry "Paid less, liked it more" (NJibDzEsZPk) was seen in the first 30 rows of the Shorts list on Dec 30; the published copy is fine.
+- VOICE MODEL ENDS: "Gemini 2.5 Flash Preview TTS" is shut down on January 30, 2027. Test Sadaltager on Gemini 3.8 Flash TTS (or 3.8 Flash-Lite TTS) before then.
 
-### Fast method that worked Dec 24 (about 35 s per video)
+### Batch 7 (Dec 30) - source, topics, stats
+- Source + engine updates: G:\My Drive\Brainbites\brainbites_batch7_final.tgz (NOTES.md inside: restore, workflow, sources). It includes kit7.py. Voices: BrainBites_VO7_<folder>.wav in the same folder.
+- Stats Dec 30, YouTube: ContagiousYawning 1,241, Stroop 1,203, Conformity 695; IllusionOfTransparency 129, IdentifiableVictim 116, Obedience 106; the rest under 50. -> "Try this now" videos win.
+- Stats Dec 30, Instagram views: UltimatumGame 1,453, CognitiveDissonance 1,451, IdentifiableVictim 1,194; IllusoryTruth 188, SpacingEffect 173, MozartEffect 165, SerialPosition 60. -> Money and choice studies win; study tips are weak.
+- So Batch 7 = interactive puzzles/illusions (BlindSpot, MontyHall, MosesIllusion, BoubaKiki, WhiteBear, BatAndBall, FalseMemory, RubberHand, CandleProblem, ConfirmationBias) + money (PowerOfFree, DenominationEffect, CharmPricing) + one story (PhantomVibration).
+
+### Upload method that worked Dec 30
+- FRONT the tab you upload in (tabs_select): Studio's title/description stay empty in a background tab, and Business Suite uploads crawl in one.
+- YouTube: define helpers once (prefetch blob, open Create via .ytcpAppHeaderCreateIcon button, fill, 3x Next, insert the date text), then a REAL Enter key confirms the date, then time + Schedule by script. Keep one script call under 25 s.
+- Instagram: relay blob; in the patched HTMLInputElement.prototype.click set the files after a 300 ms setTimeout (setting them synchronously attaches nothing). Wait for 100% before Next. Then Schedule, focus the date input by script, real ctrl+a + mm/dd/yyyy + Enter, spinbutton arrows with a wait for each aria-valuenow change.
+
+### Older method (Dec 24) (about 35 s per video)
 - YouTube: prefetch the mp4 blobs into window vars first (a fetch hanging inside a 50 s browser batch looks like a failure but can still upload: check the Shorts
   list for a draft before retrying). execCommand title/description worked with the Studio tab in front. After the first upload, click Create > Upload videos and
   reuse the page. Date: real click on the date box, ctrl+a, type "27 Dec 2026", Enter; then time, then time zone.
@@ -131,3 +141,4 @@ All 21 older mp4s are on both platforms. Batch 5 (14 videos) covers Instagram to
 ## Fact-check caveats (already in captions)
 LossAversion (raising scene = illustration; "twice" = average), SunkCost (only first half of season), ParadoxOfChoice (replications mixed), Pygmalion (debated, small effects), DunningKruger (statistical-artifact critique), DefaultEffect (registered consent, not donations), ChangeBlindness (small study), Because (small study, mixed replications), ImplementationIntentions (one-week student study), PricePlacebo (small single study), FreshStart (correlational), LikingGap (Maya = dramatization), HindsightBias (on-screen % = labelled examples).
 Batch 6: Conformity (1950s US male students), CognitiveDissonance (small study, mild ratings), IdentifiableVictim (later studies smaller; child = illustration), IllusionOfTransparency (Dan = dramatization), SerialPosition (Sam = dramatization), UltimatumGame ($100 = illustration), Obedience (later doubts about belief in shocks), MozartEffect (myth-busting), SpacingEffect (Zoe/Leo = dramatization), Doodling (original not replicated).
+Batch 7: PowerOfFree (figures = buyers only; cart = illustration), BlindSpot (none), MontyHall (humans ~66% vs pigeons ~96% by the end of training), DenominationEffect (Leo/Maya = dramatization), MosesIllusion (~half of the ANSWERS, not people), PhantomVibration (Nina = dramatization; cause is a theory), CharmPricing (parcels = illustration), BoubaKiki (weak in Romanian/Turkish/Mandarin), WhiteBear (red car = red Volkswagen in exp 2), BatAndBall (17% = all three items), FalseMemory (55% = exp 2), RubberHand (n=10), CandleProblem (Adamson 1952 "about twice" via secondary source), ConfirmationBias (6 of 29 without a wrong guess first).
