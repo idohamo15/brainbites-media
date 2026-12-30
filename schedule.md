@@ -7,17 +7,16 @@ YouTube is CAUGHT UP: the 4 missing Batch 6 videos are scheduled. (CognitiveDiss
 | Dec 30 | - | - | IllusoryTruth | SpacingEffect | LaborIllusion |
 | Dec 31 | SpacingEffect | LaborIllusion | Doodling | Doodling | PowerOfFree |
 | Jan 1 | PowerOfFree | BlindSpot | - | BlindSpot | MontyHall |
-| Jan 2 | MontyHall | DenominationEffect | - | DenominationEffect | **MosesIllusion (TO UPLOAD)** |
-| Jan 3 | **MosesIllusion** | **PhantomVibration** | - | **PhantomVibration** | **CharmPricing** |
-| Jan 4 | **CharmPricing** | **BoubaKiki** | - | **BoubaKiki** | **WhiteBear** |
-| Jan 5 | **WhiteBear** | **BatAndBall** | - | **BatAndBall** | **FalseMemory** |
-| Jan 6 | **FalseMemory** | **RubberHand** | - | **RubberHand** | **CandleProblem** |
-| Jan 7 | **CandleProblem** | **ConfirmationBias** | - | **ConfirmationBias** | free -> Batch 8 #1 |
-Bold = TO UPLOAD (planned slot). Everything not bold is scheduled.
-- NEXT UPLOADS (both platforms): MosesIllusion onward, in the order above. Files are in videos/, texts in yt_meta.json. YouTube had 8 uploads on Dec 30 (cap about 10 per day).
-- The PC went offline at 09:49 on Dec 30, right before MosesIllusion.
-- CHECK FIRST: Instagram MontyHall (Jan 1 19:00) and DenominationEffect (Jan 2 07:00) were confirmed on submit but their thumbnails were not seen in Content > Scheduled yet.
+| Jan 2 | MontyHall | DenominationEffect | - | DenominationEffect | MosesIllusion |
+| Jan 3 | MosesIllusion | PhantomVibration | - | PhantomVibration | CharmPricing |
+| Jan 4 | **CharmPricing** | **BoubaKiki** | - | BoubaKiki | WhiteBear |
+| Jan 5 | **WhiteBear** | **BatAndBall** | - | BatAndBall | FalseMemory |
+| Jan 6 | **FalseMemory** | **RubberHand** | - | RubberHand | CandleProblem |
+| Jan 7 | **CandleProblem** | **ConfirmationBias** | - | ConfirmationBias | free -> Batch 8 #1 |
+Bold = YouTube TO UPLOAD (planned slot). Everything not bold is scheduled. ALL of Batch 7 is scheduled on Instagram.
+- NEXT UPLOADS (YouTube only, 8 videos): CharmPricing onward, in the order above. Files are in videos/, texts in yt_meta.json. 10 uploads were used on Dec 30 (the usual daily cap), so do these on Thu Dec 31.
 - Next free: Instagram Jan 7 19:00, YouTube Jan 8 03:00 -> Batch 8 (production run Wed Jan 6).
+- The PC was offline 09:49-10:13 on Dec 30, then came back; the Instagram work continued until 10:35.
 - STUCK COPY TO DELETE (needs the user's OK): "brainbites067's Video" (Conformity, reel ID 1052181660527287), scheduled Jan 15, 2027 19:00. Delete before Jan 15.
 - No dead entry "Paid less, liked it more" (NJibDzEsZPk) was seen in the first 30 rows of the Shorts list on Dec 30; the published copy is fine.
 - VOICE MODEL ENDS: "Gemini 2.5 Flash Preview TTS" is shut down on January 30, 2027. Test Sadaltager on Gemini 3.8 Flash TTS (or 3.8 Flash-Lite TTS) before then.
