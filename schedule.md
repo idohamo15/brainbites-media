@@ -18,7 +18,7 @@ Everything in the table is scheduled (or already public).
 - NEXT UPLOADS: none until Batch 8 exists. 8 YouTube uploads were used on Dec 31, no daily-limit message.
 - Next free: Instagram Jan 7 19:00, YouTube Jan 8 03:00 -> Batch 8 (production run Wed Jan 6).
 - The PC was offline 09:49-10:13 on Dec 30, then came back; the Instagram work continued until 10:35.
-- STUCK COPY (user OK given Dec 30; the Dec 30 production session deletes it Thu Dec 31 ~16:35, other runs leave it alone): "brainbites067's Video" (Conformity, reel ID 1052181660527287), scheduled Jan 15, 2027 19:00. Delete before Jan 15.
+- STUCK COPY (user OK given Dec 30; PC offline at the Dec 31 16:35 attempt; the Dec 30 production session retries Wed Jan 6 09:10, other runs leave it alone): "brainbites067's Video" (Conformity, reel ID 1052181660527287), scheduled Jan 15, 2027 19:00. Delete before Jan 15.
 - No dead entry "Paid less, liked it more" (NJibDzEsZPk) was seen in the first 30 rows of the Shorts list on Dec 30; the published copy is fine.
 - VOICE MODEL ENDS: "Gemini 2.5 Flash Preview TTS" is shut down on January 30, 2027. Test Sadaltager on Gemini 3.8 Flash TTS (or 3.8 Flash-Lite TTS) before then.
 
