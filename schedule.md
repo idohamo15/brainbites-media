@@ -1,7 +1,8 @@
 # BrainBites schedule log (THE live log: read + update every run; the Drive copy is outdated)
 
-## CURRENT STATUS (Dec 30 production run, 09:04-10:30 Israel) - READ THIS FIRST
-YouTube is CAUGHT UP: the 4 missing Batch 6 videos are scheduled. (CognitiveDissonance was live on Dec 27 after all.) Batch 7 = 14 NEW videos, voiced and rendered.
+## CURRENT STATUS (Dec 31 scheduling run, 15:38-16:00 Israel) - READ THIS FIRST
+BOTH PLATFORMS ARE CAUGHT UP and hold the same videos. All of Batch 7 is scheduled on YouTube AND Instagram. THE BACKLOG IS EMPTY: Batch 8 is needed.
+Dec 31 run: uploaded the last 8 Batch 7 videos to YouTube (CharmPricing .. ConfirmationBias, Jan 4 03:00 - Jan 7 07:00), each date/time confirmed in Studio. Instagram queue checked in Content > Scheduled (nothing to add).
 | Date | YT 03:00 | YT 07:00 | YT 19:00 | IG 07:00 | IG 19:00 |
 |---|---|---|---|---|---|
 | Dec 30 | - | - | IllusoryTruth | SpacingEffect | LaborIllusion |
@@ -9,12 +10,12 @@ YouTube is CAUGHT UP: the 4 missing Batch 6 videos are scheduled. (CognitiveDiss
 | Jan 1 | PowerOfFree | BlindSpot | - | BlindSpot | MontyHall |
 | Jan 2 | MontyHall | DenominationEffect | - | DenominationEffect | MosesIllusion |
 | Jan 3 | MosesIllusion | PhantomVibration | - | PhantomVibration | CharmPricing |
-| Jan 4 | **CharmPricing** | **BoubaKiki** | - | BoubaKiki | WhiteBear |
-| Jan 5 | **WhiteBear** | **BatAndBall** | - | BatAndBall | FalseMemory |
-| Jan 6 | **FalseMemory** | **RubberHand** | - | RubberHand | CandleProblem |
-| Jan 7 | **CandleProblem** | **ConfirmationBias** | - | ConfirmationBias | free -> Batch 8 #1 |
-Bold = YouTube TO UPLOAD (planned slot). Everything not bold is scheduled. ALL of Batch 7 is scheduled on Instagram.
-- NEXT UPLOADS (YouTube only, 8 videos): CharmPricing onward, in the order above. Files are in videos/, texts in yt_meta.json. 10 uploads were used on Dec 30 (the usual daily cap), so do these on Thu Dec 31.
+| Jan 4 | CharmPricing | BoubaKiki | - | BoubaKiki | WhiteBear |
+| Jan 5 | WhiteBear | BatAndBall | - | BatAndBall | FalseMemory |
+| Jan 6 | FalseMemory | RubberHand | - | RubberHand | CandleProblem |
+| Jan 7 | CandleProblem | ConfirmationBias | - | ConfirmationBias | free -> Batch 8 #1 |
+Everything in the table is scheduled (or already public).
+- NEXT UPLOADS: none until Batch 8 exists. 8 YouTube uploads were used on Dec 31, no daily-limit message.
 - Next free: Instagram Jan 7 19:00, YouTube Jan 8 03:00 -> Batch 8 (production run Wed Jan 6).
 - The PC was offline 09:49-10:13 on Dec 30, then came back; the Instagram work continued until 10:35.
 - STUCK COPY (user OK given Dec 30; the Dec 30 production session deletes it Thu Dec 31 ~16:35, other runs leave it alone): "brainbites067's Video" (Conformity, reel ID 1052181660527287), scheduled Jan 15, 2027 19:00. Delete before Jan 15.
@@ -26,6 +27,11 @@ Bold = YouTube TO UPLOAD (planned slot). Everything not bold is scheduled. ALL o
 - Stats Dec 30, YouTube: ContagiousYawning 1,241, Stroop 1,203, Conformity 695; IllusionOfTransparency 129, IdentifiableVictim 116, Obedience 106; the rest under 50. -> "Try this now" videos win.
 - Stats Dec 30, Instagram views: UltimatumGame 1,453, CognitiveDissonance 1,451, IdentifiableVictim 1,194; IllusoryTruth 188, SpacingEffect 173, MozartEffect 165, SerialPosition 60. -> Money and choice studies win; study tips are weak.
 - So Batch 7 = interactive puzzles/illusions (BlindSpot, MontyHall, MosesIllusion, BoubaKiki, WhiteBear, BatAndBall, FalseMemory, RubberHand, CandleProblem, ConfirmationBias) + money (PowerOfFree, DenominationEffect, CharmPricing) + one story (PhantomVibration).
+
+### YouTube script notes (Dec 31, about 30 s per video)
+- Date text goes in 'ytcp-date-picker input' (NOT the first input in the dialog: that is the time box), then a real Enter.
+- The time zone sometimes starts unset (a "Time zone" button): pick Jerusalem, then re-check the time. Time list: retry up to 3 times.
+- After Schedule, wait up to 12 s for the confirmation dialog before closing it, or the next upload finds no file input. The dialog can wrongly say "Video published" with the file name; check the video's Visibility (CandleProblem was fine).
 
 ### Upload method that worked Dec 30
 - FRONT the tab you upload in (tabs_select): Studio's title/description stay empty in a background tab, and Business Suite uploads crawl in one.
